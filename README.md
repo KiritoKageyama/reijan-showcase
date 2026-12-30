@@ -19,7 +19,7 @@ your own PC.**
 | **A manuscript editor** with eight named citation styles (APA 7, MLA 9, Harvard, Chicago author-date, IEEE, Vancouver, AMA 11, Nature) and Word export | A paper goes from first note to an editable .docx without leaving the app. |
 | **Evidence checks on a paper**: reported numbers, labelled claims, graded evidence, retraction status and who cites it | A paper can be judged before it is cited. Only its DOI or title leaves the PC. |
 | **Note-level AI permissions**: open to AI, kept on this PC, or hidden from every AI, with approval before any AI edit and a history of each request | You decide what any model may read or change, and can check afterwards what it did. Reijan also works with no AI at all. |
-| **On-device grammar checking**: underlines as you type, and a small local model that reads each finished sentence | In testing, its hint appeared about 3.5 seconds after typing stopped, and nothing was sent off the PC. |
+| **On-device grammar checking** that underlines mistakes as you type | The suggested fix appears at the word about 0.9 seconds after the last key press, measured in the running app, and nothing is sent off the PC. |
 
 ## A look around
 
